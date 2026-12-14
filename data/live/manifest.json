@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-13T16:41:08.622Z",
+  "updatedAt": "2026-12-14T06:45:22.963Z",
   "source": "https://transport.tallinn.ee",
-  "vehiclesBytes": 13431,
+  "vehiclesBytes": 23443,
   "stopsBytes": 207702,
-  "routesBytes": 381817,
+  "routesBytes": 359037,
   "shapeLines": [
     "1",
     "2",
